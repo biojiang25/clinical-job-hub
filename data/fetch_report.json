@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-14T10:56:15",
-  "finished_at": "2026-12-14T10:56:52",
+  "started_at": "2026-12-15T16:56:43",
+  "finished_at": "2026-12-15T16:57:28",
   "sources": 10,
-  "scanned": 912,
-  "accepted": 49,
+  "scanned": 914,
+  "accepted": 50,
   "rejected_non_direct": 0,
   "rejected_unreachable": 0,
-  "inserted": 49,
+  "inserted": 50,
   "updated": 0,
   "errors": [],
   "dry_run": false
