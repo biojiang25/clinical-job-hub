@@ -1,8 +1,8 @@
 {
-  "started_at": "2026-12-22T04:03:59",
-  "finished_at": "2026-12-22T04:04:36",
+  "started_at": "2026-12-23T03:31:28",
+  "finished_at": "2026-12-23T03:32:08",
   "sources": 10,
-  "scanned": 915,
+  "scanned": 918,
   "accepted": 49,
   "rejected_non_direct": 0,
   "rejected_unreachable": 0,
