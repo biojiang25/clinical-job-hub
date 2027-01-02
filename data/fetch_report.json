@@ -1,13 +1,19 @@
 {
-  "started_at": "2027-01-01T03:56:12",
-  "finished_at": "2027-01-01T03:58:44",
+  "started_at": "2027-01-02T03:37:26",
+  "finished_at": "2027-01-02T03:42:19",
   "sources": 10,
-  "scanned": 916,
-  "accepted": 49,
+  "scanned": 674,
+  "accepted": 0,
   "rejected_non_direct": 0,
   "rejected_unreachable": 0,
-  "inserted": 49,
+  "inserted": 0,
   "updated": 0,
-  "errors": [],
+  "errors": [
+    {
+      "source": "gaoxiao_job",
+      "url": "https://www.gaoxiaojob.com/",
+      "error": "fetch failed: https://www.gaoxiaojob.com/, error=HTTPSConnectionPool(host='www.gaoxiaojob.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gaoxiaojob.com', port=443) at 0x7f63df553350>, 'Connection to www.gaoxiaojob.com timed out. (connect timeout=15)'))"
+    }
+  ],
   "dry_run": false
 }
